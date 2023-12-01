@@ -7,7 +7,7 @@ Sofia Nuñez Montenegro
 
 ## INTRODUCCIÓN
 
-Poster o Brochure
+[![POSTER-CHALECO-LED-PARA-CICLISTAS-1.png](https://i.postimg.cc/fyz7WHrL/POSTER-CHALECO-LED-PARA-CICLISTAS-1.png)](https://postimg.cc/r0HRQ9cX)
 
 [![Resultado-FInal-png.jpg](https://i.postimg.cc/C1KC3tTh/Resultado-FInal-png.jpg)](https://postimg.cc/d7zTd5Vp)
 
