@@ -1,13 +1,15 @@
-Chaleco_LED para usuarios de bicibletas
+# Chaleco_LED para usuarios de bicibletas
 
-Carlos David Manzanares Medina
+##Integrantes
+
+Carlos David Manzanares Medina. <br>
 Sofia Nuñez Montenegro
 
-Descripción y/o Introducción
+## Introducción
 
 Poster o Brochure
 
-Imagen tipo banner de la implementación del proyecto (resultado final)
+
 
 Vídeo del proyecto: Deberá crear un vídeo y subirlo a una plataforma como puede ser youtube, explicando del proyecto lo siguiente:
 
