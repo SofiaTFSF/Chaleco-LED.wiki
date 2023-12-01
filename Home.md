@@ -9,7 +9,7 @@ Sofia Nuñez Montenegro
 
 Poster o Brochure
 
-Resultado final png
+https://postimg.cc/d7zTd5Vp 
 
 Vídeo del proyecto: Deberá crear un vídeo y subirlo a una plataforma como puede ser youtube, explicando del proyecto lo siguiente:
 La solución planteada (los módulos usados)
