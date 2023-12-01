@@ -1,6 +1,6 @@
 # Chaleco_LED para usuarios de bicibletas
 
-##Integrantes
+## Integrantes
 
 Carlos David Manzanares Medina. <br>
 Sofia Nuñez Montenegro
